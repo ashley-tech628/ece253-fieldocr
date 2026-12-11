@@ -1,0 +1,13 @@
+split,condition,method,images,mean_psnr_db,mean_ssim,mean_clean_ocr_agreement_proxy,target_hits,target_labeled
+val,low_light,raw,11,10.845,0.3902,0.6796,0,0
+val,low_light,clahe,11,15.367,0.5774,0.7299,0,0
+val,low_light,clahe_residual,11,21.457,0.6464,0.7676,0,0
+val,low_light_motion_blur,raw,11,10.819,0.3352,0.2006,0,0
+val,low_light_motion_blur,clahe,11,15.178,0.4785,0.4609,0,0
+val,low_light_motion_blur,clahe_residual,11,20.594,0.5398,0.4452,0,0
+test,low_light,raw,6,9.866,0.4291,0.7849,6,6
+test,low_light,clahe,6,12.625,0.5429,0.8212,6,6
+test,low_light,clahe_residual,6,18.541,0.6258,0.8325,6,6
+test,low_light_motion_blur,raw,6,9.851,0.3923,0.3227,3,6
+test,low_light_motion_blur,clahe,6,12.591,0.4792,0.3375,4,6
+test,low_light_motion_blur,clahe_residual,6,17.783,0.5525,0.3662,4,6

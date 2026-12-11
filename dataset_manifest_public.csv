@@ -1,0 +1,71 @@
+id,source_kind,source_group,seed,exposure_linear,photons,read_sigma_linear,motion_psf_length_px,motion_psf_angle_deg
+C001,AI-generated source scene,AI_scanner,2533069,0.16,500.0,0.003,13,74.92463
+C002,AI-generated source scene,AI_server,2534078,0.16,500.0,0.003,11,19.10013
+C003,AI-generated source scene,AI_power,2535087,0.16,500.0,0.003,11,87.94336
+C004,AI-generated source scene,AI_thermal,2536096,0.16,500.0,0.003,11,163.20495
+C005,AI-generated source scene,AI_analyzer,2537105,0.16,500.0,0.003,11,110.14325
+C006,AI-generated source scene,AI_multimeter,2538114,0.16,500.0,0.003,13,35.06541
+C007,AI-generated source scene,AI_scale,2539123,0.16,500.0,0.003,13,32.98901
+C008,AI-generated source scene,AI_thermal,2540132,0.16,500.0,0.003,11,15.26182
+C009,AI-generated source scene,AI_solder,2541141,0.16,500.0,0.003,11,44.79404
+C010,AI-generated source scene,AI_analyzer,2542150,0.16,500.0,0.003,11,126.10313
+C011,AI-generated source scene,AI_projector,2543159,0.16,500.0,0.003,12,58.47805
+C012,AI-generated source scene,AI_multimeter,2544168,0.16,500.0,0.003,13,90.84498
+C013,AI-generated source scene,AI_microscope,2545177,0.16,500.0,0.003,13,70.93438
+C014,AI-generated source scene,AI_analyzer,2546186,0.16,500.0,0.003,11,94.70294
+C015,AI-generated source scene,AI_projector,2547195,0.16,500.0,0.003,12,107.75437
+C016,AI-generated source scene,AI_motor,2548204,0.16,500.0,0.003,13,140.64271
+C017,AI-generated source scene,AI_daq,2549213,0.16,500.0,0.003,13,126.39758
+C018,AI-generated source scene,AI_compressor,2550222,0.16,500.0,0.003,13,136.14966
+C019,AI-generated source scene,AI_charger,2551231,0.16,500.0,0.003,12,69.89417
+C020,AI-generated source scene,AI_solder,2552240,0.16,500.0,0.003,11,101.7261
+C021,AI-generated source scene,AI_router,2553249,0.16,500.0,0.003,11,89.04788
+C022,AI-generated source scene,AI_switch,2554258,0.16,500.0,0.003,11,104.27773
+C023,AI-generated source scene,AI_oscilloscope,2555267,0.16,500.0,0.003,12,30.63783
+C024,AI-generated source scene,AI_ups,2556276,0.16,500.0,0.003,11,78.40465
+C025,AI-generated source scene,AI_centrifuge,2557285,0.16,500.0,0.003,13,38.78907
+C026,AI-generated source scene,AI_scanner,2558294,0.16,500.0,0.003,13,77.96088
+C027,AI-generated source scene,AI_server,2559303,0.16,500.0,0.003,11,92.14975
+C028,AI-generated source scene,AI_power,2560312,0.16,500.0,0.003,11,18.1878
+C029,AI-generated source scene,AI_flow,2561321,0.16,500.0,0.003,13,38.65778
+C030,AI-generated source scene,AI_controller,2562330,0.16,500.0,0.003,13,150.62307
+C031,AI-generated source scene,AI_hvac,2563339,0.16,500.0,0.003,13,42.73995
+C032,AI-generated source scene,AI_inverter,2564348,0.16,500.0,0.003,13,61.54944
+C033,AI-generated source scene,AI_camera,2565357,0.16,500.0,0.003,11,77.70028
+C034,AI-generated source scene,AI_vacuum,2566366,0.16,500.0,0.003,11,70.06765
+C035,AI-generated source scene,AI_oscillator,2567375,0.16,500.0,0.003,11,41.53212
+C036,AI-generated source scene,AI_pump,2568384,0.16,500.0,0.003,11,17.7569
+C037,AI-generated source scene,AI_robot,2569393,0.16,500.0,0.003,11,143.05636
+C038,user-provided physical photo,NP001,2570402,0.16,500.0,0.003,15,33.00496
+C039,user-provided physical photo,NP002,2571411,0.16,500.0,0.003,15,36.23219
+C040,user-provided physical photo,NP003,2572420,0.16,500.0,0.003,15,139.42118
+C041,user-provided physical photo,NP004,2573429,0.16,500.0,0.003,15,147.44026
+C042,user-provided physical photo,NP006,2574438,0.16,500.0,0.003,15,135.51645
+C043,user-provided physical photo,NP007,2575447,0.16,500.0,0.003,18,27.61133
+C044,web photo from prior NP set,NP012,2576456,0.16,500.0,0.003,12,163.05534
+C045,web photo from prior NP set,NP018,2577465,0.16,500.0,0.003,12,30.93319
+C046,web photo from prior NP set,NP024,2578474,0.16,500.0,0.003,9,108.74364
+C047,web photo from prior NP set,NP026,2579483,0.16,500.0,0.003,10,97.7673
+C048,web photo from prior NP set,NP027,2580492,0.16,500.0,0.003,9,140.4837
+C049,web photo from prior NP set,NP033,2581501,0.16,500.0,0.003,9,75.59863
+C050,web photo from prior NP set,NP035,2582510,0.16,500.0,0.003,9,85.54599
+C051,web photo from prior NP set,NP040,2583519,0.16,500.0,0.003,9,113.69258
+C052,web photo from prior NP set,NP046,2584528,0.16,500.0,0.003,9,88.56532
+C053,web photo from prior NP set,NP050,2585537,0.16,500.0,0.003,9,42.52855
+C054,web photo from prior NP set,NP051,2586546,0.16,500.0,0.003,10,101.3009
+C055,web photo from prior NP set,NP052,2587555,0.16,500.0,0.003,9,149.44532
+C056,web photo from prior NP set,NP091,2588564,0.16,500.0,0.003,18,42.95845
+C057,web photo from prior NP set,NP092,2589573,0.16,500.0,0.003,18,117.92876
+C058,web-image screenshot derivative,NP059,2590582,0.16,500.0,0.003,9,54.56989
+C059,web-image screenshot derivative,NP072,2591591,0.16,500.0,0.003,9,109.4949
+C060,web-image screenshot derivative,NP076,2592600,0.16,500.0,0.003,9,23.01697
+C061,web-image screenshot derivative,NP084,2593609,0.16,500.0,0.003,9,62.34758
+C062,web-image screenshot derivative,NP085,2594618,0.16,500.0,0.003,9,22.37468
+C063,web-image screenshot derivative,NP086,2595627,0.16,500.0,0.003,9,147.42291
+C064,web-image screenshot derivative,NP088,2596636,0.16,500.0,0.003,9,45.21339
+C065,web-image screenshot derivative,NP090,2597645,0.16,500.0,0.003,9,18.9917
+C066,web-image screenshot derivative,NP093,2598654,0.16,500.0,0.003,9,49.41971
+C067,web-image screenshot derivative,NP094,2599663,0.16,500.0,0.003,9,137.43114
+C068,web-image screenshot derivative,NP096,2600672,0.16,500.0,0.003,9,96.99494
+C069,web-image screenshot derivative,NP098,2601681,0.16,500.0,0.003,9,131.56029
+C070,web-image screenshot derivative,NP100,2602690,0.16,500.0,0.003,9,91.02126

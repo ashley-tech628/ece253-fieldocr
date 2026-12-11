@@ -1,0 +1,8 @@
+*.pth
+*.pt
+*.parquet
+__pycache__/
+.venv/
+runs/
+data/
+*.zip

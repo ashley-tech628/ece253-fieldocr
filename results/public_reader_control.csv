@@ -1,0 +1,13 @@
+condition,view,model,n,exact,exact_pct,cer,median_recognition_ms
+blur,clahe,PP-OCRv6_medium_rec,500,390,78.0,0.0695,200.8
+blur,clahe,rapidocr,500,301,60.2,0.1573,17.7
+blur,raw,PP-OCRv6_medium_rec,500,397,79.4,0.0641,203.0
+blur,raw,rapidocr,500,297,59.4,0.1573,75.3
+low,clahe,PP-OCRv6_medium_rec,500,186,37.2,0.4557,200.9
+low,clahe,rapidocr,500,102,20.4,0.5718,17.9
+low,raw,PP-OCRv6_medium_rec,500,195,39.0,0.4527,202.6
+low,raw,rapidocr,500,106,21.2,0.5748,64.7
+mixed,clahe,PP-OCRv6_medium_rec,500,179,35.8,0.4721,201.5
+mixed,clahe,rapidocr,500,100,20.0,0.595,18.2
+mixed,raw,PP-OCRv6_medium_rec,500,184,36.8,0.4679,202.5
+mixed,raw,rapidocr,500,109,21.8,0.5885,75.7

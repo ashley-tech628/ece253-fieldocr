@@ -1,0 +1,20 @@
+{
+  "source_zip": "New folder (2).zip",
+  "source_zip_sha256": "1cb20336bf6cf7f4897b4bcf9e8e8eda62d7f7e548fbdf278b24df023b335d88",
+  "pair_count": 70,
+  "conditions": [
+    "clean",
+    "low_light",
+    "motion_blur",
+    "low_light_motion_blur"
+  ],
+  "description": "Deterministic simulated low light and directional camera-motion blur from clean reference images; none are newly captured low-light/blur photographs",
+  "provenance_caution": "Sources include AI-generated scenes, prior user-provided photos, prior web photos and web-image screenshots; do not call all sources self-collected photos",
+  "order": "Linear-light directional blur before exposure+noise in the combined condition",
+  "shared_noise": "Low-light and combined variants use the same base Gaussian draws with signal-dependent shot-noise scale",
+  "max_side": 2048,
+  "exposure_linear": 0.16,
+  "photons": 500.0,
+  "read_sigma_linear": 0.003,
+  "generator": "make_clean70_corruptions.py"
+}

@@ -1,0 +1,7 @@
+split,method,samples,exact,exact_pct
+fresh_lstr_test,old_rapid_gate,1000,314,31.4
+fresh_lstr_test,pretrained_trocr,1000,131,13.1
+fresh_lstr_test,finetuned_trocr,1000,376,37.6
+seen_estr_real,old_rapid_gate,60,52,86.67
+seen_estr_real,pretrained_trocr,60,17,28.33
+seen_estr_real,finetuned_trocr,60,32,53.33
